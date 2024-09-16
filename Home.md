@@ -8,7 +8,7 @@ If you are a member of this lab, these links will introduce you to all of our re
 - Textbook: https://hackmd.io/@0u33W-OOTm2AI2VgNuXi3Q/Bk2c7Zok0
 - Slack: https://slack.com/ (create an account-you will be invited to join our lab slack)
 - Group Guidelines: https://hackmd.io/@kPgwji-3Sie4SJpB2pZ1jg/r1yBZOgY2
-- Lab Zotero: In development
+- Lab Zotero: https://www.zotero.org/groups/5665066/occlab
 - You will also recieve an invite to the lab OneDrive, where things like presentations are kept.
 
 Member Repositories:
