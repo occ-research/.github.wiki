@@ -9,4 +9,4 @@ If you are a member of this lab, these links will introduce you to all of our re
 - Slack: https://slack.com/ (create an account-you will be invited to join our lab slack)
 - Group Guidelines: https://hackmd.io/@kPgwji-3Sie4SJpB2pZ1jg/r1yBZOgY2
 - Lab Zotero: https://www.zotero.org/groups/5665066/occlab
-- You will also recieve an invite to the lab OneDrive, where things like presentations are kept.
+- You will also receive an invite to the lab OneDrive, where items like presentations are kept.
