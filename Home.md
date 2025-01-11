@@ -11,6 +11,6 @@ If you are a member of this lab, these links will introduce you to all of our re
 - Lab Zotero: https://www.zotero.org/groups/5665066/occlab
 - Group OneDrive: https://tuprd-my.sharepoint.com/:f:/r/personal/tuq41374_temple_edu/Documents/OCC_Lab?csf=1&web=1&e=38zMwe> 
 
-_The OCC_Lab OneDrive is where you will find shared folders for specific projects, group meeting schedules, presentations, etc. _
+The OCC_Lab OneDrive is where you will find shared folders for specific projects, group meeting schedules, presentations, etc.
 
 
